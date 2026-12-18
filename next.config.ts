@@ -43,6 +43,8 @@ const nextConfig: NextConfig = {
         redirects: async () => [
           { source: "/es", destination: "/", permanent: true },
           { source: "/es/:ruta*", destination: "/:ruta*", permanent: true },
+          // Dirección de la web anterior (en la estática lo hace build-static.mjs)
+          { source: "/proyectos-anteriores", destination: "/trayectoria/", permanent: true },
         ],
         // afterFiles: después de los archivos de public/ y las rutas fijas
         // (backstage, api…), y antes de la ruta dinámica [locale], que
